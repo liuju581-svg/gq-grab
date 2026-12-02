@@ -1,1 +1,7 @@
-{"versionCode":95,"versionName":"5.1.0","url":"https://cdn.jsdelivr.net/gh/liuju581-svg/gq-grab@main/app-95.apk","force":false,"note":"1. 界面换成液态玻璃：卡片、按钮、顶栏、底栏都带高光和描边\n2. 背景图开着的效果最明显，纯色背景下会显得偏白\n3. 功能没动，抢课逻辑和上一版一致"}
+{
+  "versionCode": 96,
+  "versionName": "5.1.1",
+  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-96.apk",
+  "force": false,
+  "note": "1. 液态玻璃界面\n2. 更新检查改多源，jsDelivr 缓存卡住也能收到新版\n3. 下载失败会自动换镜像"
+}
