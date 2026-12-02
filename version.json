@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "5.1.2",
-  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-97.apk",
+  "versionCode": 98,
+  "versionName": "5.1.3",
+  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-98.apk",
   "force": false,
-  "note": "1. 液态玻璃界面（半透明卡片 + 顶部高光 + 倒角描边）\n2. 更新检查改多源：ghfast / raw / jsDelivr 都问一遍，谁都拦不住\n3. 下载失败自动换镜像"
+  "note": "1. 修复同时抢多个活动时的状态串台\n2. 修复被站点明确拒绝时误判成「闸开了」\n3. 坏掉的排程会自动作废，不再永远挂着"
 }
