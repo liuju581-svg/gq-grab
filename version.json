@@ -1,7 +1,1 @@
-{
-  "versionCode": 94,
-  "versionName": "5.0.4",
-  "url": "https://cdn.jsdelivr.net/gh/liuju581-svg/gq-grab@main/app-94.apk",
-  "force": false,
-  "note": "1. 换成新号的分发仓库，这一版必须手动装一次\n2. 之后的版本都能在应用内直接更新\n3. 启动校验安装包签名，被改过的包会退出"
-}
+{"versionCode":95,"versionName":"5.1.0","url":"https://cdn.jsdelivr.net/gh/liuju581-svg/gq-grab@main/app-95.apk","force":false,"note":"1. 界面换成液态玻璃：卡片、按钮、顶栏、底栏都带高光和描边\n2. 背景图开着的效果最明显，纯色背景下会显得偏白\n3. 功能没动，抢课逻辑和上一版一致"}
