@@ -1,0 +1,7 @@
+{
+  "versionCode": 94,
+  "versionName": "5.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/liuju581-svg/gq-grab@main/app-94.apk",
+  "force": false,
+  "note": "1. 换成新号的分发仓库，这一版必须手动装一次\n2. 之后的版本都能在应用内直接更新\n3. 启动校验安装包签名，被改过的包会退出"
+}
