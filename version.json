@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "5.1.4",
-  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-99.apk",
+  "versionCode": 100,
+  "versionName": "5.1.5",
+  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-100.apk",
   "force": false,
-  "note": "1. 超级岛左侧补上应用图标（之前那里是空的）\n2. 抢课核心 9 项修复：双活动等门不再互相顶、拒绝类回话不再误判成开抢、坏排程自动作废"
+  "note": "1. 待命那条通知里的时间现在会每分钟往下走了（之前卡在第一次算出来的值）\n2. 超级岛左侧补上应用图标\n3. 抢课核心 9 项修复"
 }
