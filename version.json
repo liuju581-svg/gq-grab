@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "5.1.5",
-  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-100.apk",
-  "force": false,
-  "note": "1. 待命那条通知里的时间现在会每分钟往下走了（之前卡在第一次算出来的值）\n2. 超级岛左侧补上应用图标\n3. 抢课核心 9 项修复"
+    "note":  "1. 报喜前先核对「我的活动」名单，服务端回 200 但没落库不再误报抢到了\n2. 浏览器兜底认「个人报名」按钮，直接进活动详情页点\n3. 被限流 3 次就切兜底，不再空等 78 秒",
+    "url":  "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-103.apk",
+    "versionCode":  103,
+    "versionName":  "5.1.8",
+    "force":  false
 }
