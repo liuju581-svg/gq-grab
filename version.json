@@ -1,7 +1,7 @@
 {
-    "note":  "1. 报喜前先核对「我的活动」名单，服务端回 200 但没落库不再误报抢到了\n2. 浏览器兜底认「个人报名」按钮，直接进活动详情页点\n3. 被限流 3 次就切兜底，不再空等 78 秒",
-    "url":  "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-103.apk",
-    "versionCode":  103,
-    "versionName":  "5.1.8",
+    "note":  "1. 抢课节奏改成实测版：点位后静默 30 秒 -\u003e 每 5 秒轻探 30 秒 -\u003e 每 1050ms 猛攻 2 分钟 -\u003e 阶梯放缓到 20 秒\n2. 站点每次都晚 50 多秒才开闸，前面空打只会烧风控额度（12-05 就这么被挡在门外）\n3. 报喜前核对「我的活动」名单，不再误报抢到了",
+    "url":  "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-104.apk",
+    "versionCode":  104,
+    "versionName":  "5.2.0",
     "force":  false
 }
