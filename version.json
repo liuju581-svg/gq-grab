@@ -1,1 +1,1 @@
-{"versionCode":110,"versionName":"5.3.1","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-110.apk","force":false,"note":"1. 修了「限制筛」缓存的四个问题：详情查不到时不再写成「全校」、列表不再重复解析、批量写盘、退出页面不再空跑\n2. 新增「限制筛」：按学院 / 年级 / 性别过滤，卡片上会标出你不在范围内"}
+{"versionCode":111,"versionName":"5.3.2","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-111.apk","force":false,"note":"1. 抢课核心再查一遍，修了六个问题：详情接口失联后不再每轮白等 3~5 秒超时、熔断后静默期不再被吃掉、岛上倒计时跟着换活动、线程起不来时不再泄漏、uid 恢复正常后不再被记仇停手"}
