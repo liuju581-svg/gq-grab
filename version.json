@@ -1,1 +1,1 @@
-{"versionCode":107,"versionName":"5.2.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-107.apk","force":false,"note":"1. 抢之前先查详情：status=3（报名中）才开打，以前是瞎打空枪把风控额度耗光\n2. 静默期只查详情，一发报名请求都不发\n3. 名额满了会提示「已满 61/61」，继续盯着有人退就能报\n4. 抢到后要等名单里真的出现才算，不再空欢喜"}
+{"versionCode":108,"versionName":"5.2.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-108.apk","force":false,"note":"1. 修 5.2.3 的三个毛病：活动一旦进入「进行中」就每秒空查一次详情、闸回退后第一枪被推迟、手动点「抢」也被套上了静默 30 秒的曲线\n2. 手动抢改成一直满速，不再被「轻探 5 秒」拖慢\n3. 名额满了会提示还剩几个位，已报名记录也能认出来了\n4. 抢到后要等名单里真的出现才算"}
