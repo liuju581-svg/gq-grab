@@ -1,1 +1,1 @@
-{"versionCode":111,"versionName":"5.3.2","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-111.apk","force":false,"note":"1. 抢课核心再查一遍，修了六个问题：详情接口失联后不再每轮白等 3~5 秒超时、熔断后静默期不再被吃掉、岛上倒计时跟着换活动、线程起不来时不再泄漏、uid 恢复正常后不再被记仇停手"}
+{"versionCode":112,"versionName":"5.3.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-112.apk","force":false,"note":"1. 修：站点把闸门状态在 3/2 之间抖动时，每 1.2 秒就打一枪，白烧报名配额；现在要连续 3 次（约 3.6 秒）都不是 3 才认为闸关了\n2. 修：等着开闸的那条不占「在等闸」标记，导致同时间点位的另一条不能立刻并行救急，白等 45 秒\n3. 修：桌面小部件每次刷新按实例个数重复全量解析活动列表，主线程卡顿；现在只算一次推给所有实例"}
