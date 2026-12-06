@@ -1,1 +1,1 @@
-{"versionCode":113,"versionName":"5.3.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-113.apk","force":false,"note":"1. 修：报上了但活动早就散场的（比如 12-03 的红色观影）会一直占在最上面。现在打完超过一天就不再显示，它归到「已抢到」页\n2. 修：本地补的记录把时间存成数字 0，被当成「没有时间」，导致「活动结束了没有」永远判不出来"}
+{"versionCode":114,"versionName":"5.3.5","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-114.apk","force":false,"note":"1. 修：手动点「抢」抢到的活动没有排程记录，之前永远判不出结束，还会一直占着列表最上面\n2. 修：排程记录里时间读不出来时也直接当「不知道」，现在按「没信息就收起」处理"}
