@@ -1,1 +1,1 @@
-{"versionCode":114,"versionName":"5.3.5","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-114.apk","force":false,"note":"1. 修：手动点「抢」抢到的活动没有排程记录，之前永远判不出结束，还会一直占着列表最上面\n2. 修：排程记录里时间读不出来时也直接当「不知道」，现在按「没信息就收起」处理"}
+{"versionCode":115,"versionName":"5.3.6","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-115.apk","force":false,"note":"1. 改：抢到之后会退 0.8/1.2/1.8 秒再查三次名单，不再一眼没看到就报「待确认」\n2. 改：真查不到也不说「没抢上」，改成「已受理，名单还没刷出来」，同时先记进「已抢到」页，下次扫页面自动纠正"}
