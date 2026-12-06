@@ -1,1 +1,1 @@
-{"versionCode":116,"versionName":"5.3.7","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-116.apk","force":false,"note":"1. 名单核对改成 1/2/3 秒退三次，不再一句话判死\n2. 名单匹配改用解析而不是字符串比对，数字型 id 也能认出来\n3. 未核实时不再写死「已报名」，避免和岛上提示打架"}
+{"versionCode":117,"versionName":"5.3.8","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-117.apk","force":false,"note":"1. 服务端受理了但名单没刷出来，不再显示「没抢上」，改显示「已提交·待确认」\n2. 排程和手动抢都按这个口径走，岛上会说「服务端受理了，看一眼网页」\n3. 名单核对退三次（1/2/3 秒）才下结论"}
