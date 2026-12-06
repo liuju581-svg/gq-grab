@@ -1,1 +1,1 @@
-{"versionCode":112,"versionName":"5.3.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-112.apk","force":false,"note":"1. 修：站点把闸门状态在 3/2 之间抖动时，每 1.2 秒就打一枪，白烧报名配额；现在要连续 3 次（约 3.6 秒）都不是 3 才认为闸关了\n2. 修：等着开闸的那条不占「在等闸」标记，导致同时间点位的另一条不能立刻并行救急，白等 45 秒\n3. 修：桌面小部件每次刷新按实例个数重复全量解析活动列表，主线程卡顿；现在只算一次推给所有实例"}
+{"versionCode":113,"versionName":"5.3.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-113.apk","force":false,"note":"1. 修：报上了但活动早就散场的（比如 12-03 的红色观影）会一直占在最上面。现在打完超过一天就不再显示，它归到「已抢到」页\n2. 修：本地补的记录把时间存成数字 0，被当成「没有时间」，导致「活动结束了没有」永远判不出来"}
