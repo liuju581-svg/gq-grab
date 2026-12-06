@@ -1,1 +1,1 @@
-{"versionCode":118,"versionName":"5.4.0","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-118.apk","force":false,"note":"1. 全局液态玻璃：所有卡片、按钮、输入框、顶栏底栏都换成玻璃材质\n2. 真实背景采样 + 模糊 + 饱和度增强，背景换成彩色壁纸（不再是灰白渐变）\n3. 设置 → 液态玻璃：不透明度（默认 30%）+ 液态强度（默认 60%）两个滑块，实时生效\n4. 按钮按下有回弹（scale 0.96）\n5. 强度拉到 0 = 关闭全部模糊/高光/亮边，只剩底色"}
+{"versionCode":119,"versionName":"5.4.1","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-119.apk","force":false,"note":"1. 壁纸铺满整屏，状态栏不再是一条白边\n2. 状态栏图标自动转深色，看得清\n3. 设置页内容也避开了系统栏"}
