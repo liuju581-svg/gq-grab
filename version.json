@@ -1,1 +1,1 @@
-{"versionCode":117,"versionName":"5.3.8","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-117.apk","force":false,"note":"1. 服务端受理了但名单没刷出来，不再显示「没抢上」，改显示「已提交·待确认」\n2. 排程和手动抢都按这个口径走，岛上会说「服务端受理了，看一眼网页」\n3. 名单核对退三次（1/2/3 秒）才下结论"}
+{"versionCode":118,"versionName":"5.4.0","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-118.apk","force":false,"note":"1. 全局液态玻璃：所有卡片、按钮、输入框、顶栏底栏都换成玻璃材质\n2. 真实背景采样 + 模糊 + 饱和度增强，背景换成彩色壁纸（不再是灰白渐变）\n3. 设置 → 液态玻璃：不透明度（默认 30%）+ 液态强度（默认 60%）两个滑块，实时生效\n4. 按钮按下有回弹（scale 0.96）\n5. 强度拉到 0 = 关闭全部模糊/高光/亮边，只剩底色"}
