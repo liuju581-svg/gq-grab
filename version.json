@@ -1,1 +1,1 @@
-{"versionCode":121,"versionName":"5.4.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-121.apk","force":false,"note":"1. 课表那块白底彻底去掉了，现在直接透你的背景\n2. 课程块换成玻璃质感，能看到底色和亮边\n3. 课程名加了浅影，浅色课上白字也看得清"}
+{"versionCode":122,"versionName":"5.4.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-122.apk","force":false,"note":"1. 玻璃渲染提速：饱和度改成一次性烘进背景图，滚动时不再逐像素算矩阵\n2. 修了玻璃采样位置偏移（缩放方向反了，之前看到的背景和实际位置对不上）\n3. 底色铺满不透明时自动跳过背景采样\n4. 修缩略图空指针 + 装饰层缓存漏了上边距"}
