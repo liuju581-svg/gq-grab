@@ -1,1 +1,1 @@
-{"versionCode":125,"versionName":"5.5.2","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-125.apk","force":false,"note":"1. 新增「二课助手·可滚动」小部件，活动排成一列可以上下滑\n2. 原来那个三格的是静态布局，加了滚动会撑破，所以单独做了一个\n3. 放的时候把它拉高一点，越高一次看到的越多"}
+{"versionCode":126,"versionName":"5.5.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-126.apk","force":false,"note":"1. 可滚动小部件现在列全部能报的活动，不再只给三个\n2. 内容没变就不再重绘，进应用不会闪了\n3. 顺手修了定时同步判断漏掉滚动版的问题"}
