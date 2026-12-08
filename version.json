@@ -1,1 +1,1 @@
-{"versionCode":126,"versionName":"5.5.3","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-126.apk","force":false,"note":"1. 可滚动小部件现在列全部能报的活动，不再只给三个\n2. 内容没变就不再重绘，进应用不会闪了\n3. 顺手修了定时同步判断漏掉滚动版的问题"}
+{"versionCode":127,"versionName":"5.5.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-127.apk","force":false,"note":"1. 修新加的小部件一直显示「同步中」\n2. 点刷新、定时同步现在一定会重绘，哪怕内容没变\n3. 进应用时仍然只在内容真变了才刷"}
