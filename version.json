@@ -1,1 +1,1 @@
-{"versionCode":124,"versionName":"5.5.1","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-124.apk","force":false,"note":"1. 玻璃改成 GPU 上的真折射：边缘按法线弯折背景，还带一点色散彩边\n2. 设置最底下能看到「玻璃 AGSL 折射」，如果显示「已回退」就说明这台机器的驱动没吃下着色器\n3. 底栏胶囊的按压和跟手弹簧也换了真实帧间隔"}
+{"versionCode":125,"versionName":"5.5.2","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-125.apk","force":false,"note":"1. 新增「二课助手·可滚动」小部件，活动排成一列可以上下滑\n2. 原来那个三格的是静态布局，加了滚动会撑破，所以单独做了一个\n3. 放的时候把它拉高一点，越高一次看到的越多"}
