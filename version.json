@@ -1,1 +1,1 @@
-{"versionCode":123,"versionName":"5.5.0","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-123.apk","force":false,"note":"1. 底栏换成液态玻璃：选中胶囊切换时弹簧滑过去，按下会鼓起来，快速滑动会被速度拉长\n2. 胶囊可以拽着走——按住底栏左右拖，松手落到最近的格子\n3. 图标和文字颜色按离胶囊中心的距离连续过渡，不是硬切\n4. 外壳和胶囊都是真玻璃，会透出后面的壁纸"}
+{"versionCode":124,"versionName":"5.5.1","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-124.apk","force":false,"note":"1. 玻璃改成 GPU 上的真折射：边缘按法线弯折背景，还带一点色散彩边\n2. 设置最底下能看到「玻璃 AGSL 折射」，如果显示「已回退」就说明这台机器的驱动没吃下着色器\n3. 底栏胶囊的按压和跟手弹簧也换了真实帧间隔"}
