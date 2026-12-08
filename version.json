@@ -1,1 +1,7 @@
-{"versionCode":128,"versionName":"5.5.5","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-128.apk","force":false,"note":"可滚动小部件改成和 App 里同一份列表：角标数字与行数一致，已报名的沉到最底并标 ✓"}
+{
+  "versionCode": 129,
+  "versionName": "5.6.0",
+  "url": "https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-129.apk",
+  "force": false,
+  "note": "1. 液态底栏改成真采样页面内容：滚动列表会从玻璃底下过去并跟着变形，不再是拿壁纸糊\n2. 超级岛右侧显示真实分钟数（距开抢 N分 / 已等 N分），随分钟刷新\n3. 补 POST_PROMOTED_NOTIFICATIONS 权限，Android 16 上更容易上岛\n4. 底栏采样只在滚动停下 90ms 后拍一条，不拖帧"
+}
