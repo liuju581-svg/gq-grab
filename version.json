@@ -1,1 +1,1 @@
-{"versionCode":122,"versionName":"5.4.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-122.apk","force":false,"note":"1. 玻璃渲染提速：饱和度改成一次性烘进背景图，滚动时不再逐像素算矩阵\n2. 修了玻璃采样位置偏移（缩放方向反了，之前看到的背景和实际位置对不上）\n3. 底色铺满不透明时自动跳过背景采样\n4. 修缩略图空指针 + 装饰层缓存漏了上边距"}
+{"versionCode":123,"versionName":"5.5.0","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-123.apk","force":false,"note":"1. 底栏换成液态玻璃：选中胶囊切换时弹簧滑过去，按下会鼓起来，快速滑动会被速度拉长\n2. 胶囊可以拽着走——按住底栏左右拖，松手落到最近的格子\n3. 图标和文字颜色按离胶囊中心的距离连续过渡，不是硬切\n4. 外壳和胶囊都是真玻璃，会透出后面的壁纸"}
