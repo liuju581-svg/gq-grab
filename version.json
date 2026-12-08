@@ -1,1 +1,1 @@
-{"versionCode":127,"versionName":"5.5.4","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-127.apk","force":false,"note":"1. 修新加的小部件一直显示「同步中」\n2. 点刷新、定时同步现在一定会重绘，哪怕内容没变\n3. 进应用时仍然只在内容真变了才刷"}
+{"versionCode":128,"versionName":"5.5.5","url":"https://raw.githubusercontent.com/liuju581-svg/gq-grab/main/app-128.apk","force":false,"note":"可滚动小部件改成和 App 里同一份列表：角标数字与行数一致，已报名的沉到最底并标 ✓"}
